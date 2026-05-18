@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[68118,["/propozice-ocenasek-next/_next/static/chunks/14rk12xru9d7j.js","/propozice-ocenasek-next/_next/static/chunks/0tjzy2qz5rkn1.js"],"ViewportBoundary"]
+3:I[68118,["/propozice-ocenasek-next/_next/static/chunks/14rk12xru9d7j.js","/propozice-ocenasek-next/_next/static/chunks/0tjzy2qz5rkn1.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Očenášek a.s. | Nerezové radiátory a topné tyče"}],["$","meta","1",{"name":"description","content":"Výrobce nerezových radiátorů, topných tyčí a příslušenství. Český výrobek, certifikovaná kvalita, zakázková výroba."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"siOB2FkCPV-4EZQB43RMd"}
